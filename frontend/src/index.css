@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --piggy-green: #149a48;
+  --piggy-green-dark: #0d7c39;
+  --piggy-green-light: #22b55a;
+  --piggy-mint-bg: #f5faf7;
+  --piggy-mint-card: #eaf8ef;
+  --piggy-mint-card-end: #ddf4e5;
+  --piggy-card-white: #ffffff;
+  --piggy-card-border: #e5efe8;
+  --piggy-text-primary: #141e18;
+  --piggy-text-secondary: #6b7280;
+  --piggy-text-muted: #8a9490;
+  --piggy-gold: #f5b400;
+  --piggy-gold-dark: #d99400;
+  --piggy-pink: #f6a6b2;
+  --piggy-pink-dark: #e58293;
+  --piggy-purple: #7c3aed;
+  --piggy-purple-bg: #f3e8ff;
+  --piggy-target-red: #dc2626;
+  --piggy-logout-bg: #fce8e6;
+  --piggy-logout-text: #c53030;
+  --piggy-success-bg: #e3f7ea;
+  --piggy-track-gray: #e6eae7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--piggy-mint-bg);
+  color: var(--piggy-text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
